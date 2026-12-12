@@ -1,0 +1,9 @@
+{
+  "id": "reactio-draw",
+  "name": "Reactio Draw",
+  "version": "0.12.1",
+  "minAppVersion": "1.5.0",
+  "description": "Draw structures and reactions with Reactio Draw in a tab of its own: search queries for Reaction Structure Search and editable scheme pictures in notes.",
+  "author": "Pavel Sakharov",
+  "isDesktopOnly": true
+}
